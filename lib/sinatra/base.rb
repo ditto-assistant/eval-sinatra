@@ -24,6 +24,7 @@ require 'sinatra/show_exceptions'
 require 'sinatra/version'
 
 require_relative 'middleware/logger'
+require_relative 'middleware/request_guard'
 
 module Sinatra
   # The request object. See Rack::Request for more info.
